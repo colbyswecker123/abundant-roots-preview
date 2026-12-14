@@ -3,7 +3,7 @@
   "base": "/abundant-roots-preview/",
   "files": [
     ".nojekyll",
-    "_astro/load.XTHOPPp4.css",
+    "_astro/load.C-TSGCtA.css",
     "_astro/noto-serif-display-latin-400-normal.USF2Wcf4.woff2",
     "_astro/noto-serif-display-latin-400-normal.gTjKYAq0.woff",
     "about/index.html",
@@ -17,5 +17,6 @@
     "resources/index.html",
     "review-manifest.json",
     "work-with-jillisa/index.html"
-  ]
+  ],
+  "sourceCommit": "b070be208ab440b54c2c9c914035831f74051b1b"
 }
